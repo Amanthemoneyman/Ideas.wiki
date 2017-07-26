@@ -1,0 +1,3 @@
+Capture animals and breed them with their own kind. Select dna strains to keep and to remove (All chance aka LOTTO). The higher level of breeding you have the more dna you can change within one breeding session.
+
+Example  : Breed two cows -> Menu comes up -> Red side blue side (Enchanted wool, names of dna strains) -> Level one breeding -> Can pick one to take away and one to mutate -> Cows take 5 minutes to breed -> New cow now can produce eggs.
