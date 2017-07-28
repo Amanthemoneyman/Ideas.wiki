@@ -1,0 +1,1 @@
+Like team skywars every team starts on islands and should attempt to kill the other teams. The twist is that before respawning you have to complete an inventory puzzle. After respawning another player on any team including yours will be forced to complete a puzzle and will not be able to move within that time frame.
