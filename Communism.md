@@ -1,0 +1,1 @@
+Everyone starts with the same tools and everything is spread out between players. In order to succeed you must hide your valuable items from the police in secret chests (Book shelves) that are hard to acquire. <<More Ideas Needed>> 
