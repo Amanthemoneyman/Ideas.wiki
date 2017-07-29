@@ -1,0 +1,2 @@
+ A custom gamemode where you travel the multiverse(using multiverse plugin) and come to different worlds. Basically, allow the player travel to different worlds but allow me to edit them.
+I want the ability to make a set of different worlds with custom features with all of them one world will be sandy, other world will be made of mostly trees, Skylands( scattered islands with valulable resources) ect. giving player access to these worlds by leveling up in game when they gain a total of 5 Levels unlocks the sand world ect..
