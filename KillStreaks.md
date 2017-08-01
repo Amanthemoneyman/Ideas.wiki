@@ -1,0 +1,6 @@
+ a killstreaks plugin where it has an item in slot 9, and it will never be removed. Even when they die, they spawn with it. Also they cannot move it around in their inventory. The killstreak item on right click will open a GUI menu with killstreak options. 5 Killstreak: Attack Dogs (Summons 4 friendly wolves that attack the enemy, 5 Killstreak: Supply Crate (Spawns a chest which they can loot and gives them a diamond chestplate, golden apples, or a diamond sword, Different every time they get a 5 killstreak), 10 killstreak: Dopple Ganger (Zombie Pigman with iron armor, attacks the enemy and is friendly to the owner), 20 Killstreak: Napalm / Nuke (Place the tnt down, spawns 10 tnt that drop from the sky and blows the enemy up, Not the map or does not injure the owner).
+
+~ Donor ranks MVP and up unlock Dopple Ganger Killstreak, Titan and up unlocks Napalm.
+~ The defaults on the server automatically have permission for Crate or Attack Dogs.
+~ When the player gets a 5 killstreak, they have permission to either choose attack dogs or supply crate.
+~ Said again, Defaults only have access to Attack dogs killstreak and Supply Crate.
