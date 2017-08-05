@@ -1,0 +1,3 @@
+if you kill a player that has a rank you get a rank point and the higher the rank they are in comparison to what rank you have the more points you can get with one kill
+Like if you have no rank and you kill the highest rank you get 10 rank points but if you kill the rank above you you only get like half a point
+But there'd have to be a timer for when you can kill the same person and get rank points again..?
