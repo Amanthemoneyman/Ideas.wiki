@@ -1,0 +1,1 @@
+This plugin would allow trees planted by **players** to drop items randomly, these items would have different chances of being dropped. 
